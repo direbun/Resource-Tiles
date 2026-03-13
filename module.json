@@ -1,0 +1,28 @@
+{
+  "id": "resource-bar-tiles",
+  "title": "Resource Bar Tiles",
+  "description": "Link any Tile on the canvas to an actor resource. The tile visually depletes like an HP bar as the resource changes. Supports any numeric resource, custom colors, fill direction, value text, and an optional crisis pulse when the resource runs low.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "direbun",
+      "url": "https://github.com/direbun"
+    }
+  ],
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/resource-bars.css"],
+  "languages": [
+    { "lang": "en", "name": "English", "path": "lang/en.json" }
+  ],
+  "url": "https://github.com/direbun/Resource-Tiles",
+  "manifest": "https://github.com/direbun/Resource-Tiles/releases/latest/download/module.json",
+  "download": "https://github.com/direbun/Resource-Tiles/releases/download/v1.0.0/resource-bar-tiles.zip",
+  "changelog": "https://github.com/direbun/Resource-Tiles/blob/main/CHANGELOG.md",
+  "readme": "https://github.com/direbun/Resource-Tiles/blob/main/README.md",
+  "bugs": "https://github.com/direbun/Resource-Tiles/issues",
+  "flags": {}
+}

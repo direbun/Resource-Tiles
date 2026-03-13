@@ -1,0 +1,23 @@
+{
+  "RBT.TabLabel":          "Resource Bar",
+  "RBT.Enable":            "Enable Resource Bar",
+  "RBT.EnableHint":        "This tile will act as a resource bar for the linked actor.",
+  "RBT.Actor":             "Linked Actor",
+  "RBT.ActorNone":         "— None —",
+  "RBT.ResourcePath":      "Resource (value)",
+  "RBT.ResourcePathHint":  "Select a numeric attribute, or type a custom dot-path.",
+  "RBT.MaxPath":           "Resource (max) — leave blank to auto-detect",
+  "RBT.Direction":         "Depletion Direction",
+  "RBT.DirLTR":            "Right → empties leftward",
+  "RBT.DirRTL":            "Left → empties rightward",
+  "RBT.DirBTT":            "Top → empties downward",
+  "RBT.DirTTB":            "Bottom → empties upward",
+  "RBT.FillColor":         "Fill Color",
+  "RBT.EmptyColor":        "Empty Color",
+  "RBT.ShowText":          "Show value on tile",
+  "RBT.TextColor":         "Text Color",
+  "RBT.FontSize":          "Font Size (0 = auto)",
+  "RBT.Preview":           "Live Preview",
+  "RBT.NoActor":           "No actor linked.",
+  "RBT.BadPath":           "Resource path not found on actor."
+}
